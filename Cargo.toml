@@ -8,6 +8,7 @@ keywords = ["ip", "asn", "bgp"]
 license = "MIT"
 authors = ["Frank Denis <github@pureftpd.org>"]
 edition = "2021"
+include = ["/src/**/*.rs", "/README.md", "/LICENSE"]
 
 [dependencies]
 clap = { version = "4.5", features = ["derive", "cargo", "wrap_help"] }
